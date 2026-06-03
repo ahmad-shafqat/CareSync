@@ -1,12 +1,10 @@
-import DashboardLayout from "../layouts/DashboardLayout";
+import useAuthStore from "../store/authStore";
 
 function Dashboard() {
-  return (
-    
-      <DashboardLayout>
-  <h1>Dashboard</h1>
-        </DashboardLayout>
-  );
+  const user = useAuthStore((state) => state.user);
+
+
+  return <h1>Welcome, {user?.name || "Guest"}!</h1>;
 }
 
 export default Dashboard;

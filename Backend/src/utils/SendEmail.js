@@ -11,7 +11,7 @@ const sendEmail = async (to, otp) => {
   });
 
   await transporter.sendMail({
-    from: `Task Manager <${process.env.EMAIL_USER}>`,
+    from: `Appointment System <${process.env.EMAIL_USER}>`,
     to,
     subject: "OTP Verification",
     text: `Your OTP is ${otp}`,
